@@ -2791,19 +2791,6 @@
               8.499999999999995
             ]
           }
-        ],
-        [
-          {
-            "type": "LINE",
-            "p": [
-              2.9434299833212973,
-              5.0
-            ],
-            "q": [
-              6.943429983321297,
-              15.0
-            ]
-          }
         ]
       ],
       "counter_count": 1,
@@ -2834,9 +2821,9 @@
           "centerline_gap_mm": 3.0000000000000053
         }
       ],
-      "path_count": 3,
-      "design_note": "Narrow oval and isolated interior slash distinguish zero from O.",
-      "cut_length_mm_approx": 53.21014248834849,
+      "path_count": 2,
+      "design_note": "Narrow oval with two retaining bridges; no interior slash cut.",
+      "cut_length_mm_approx": 42.43981287407948,
       "max_internal_tangent_jump_deg": 0
     },
     "1": {

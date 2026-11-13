@@ -4,13 +4,13 @@
   "font_license": "OFL-1.1",
   "utility_license": "MIT",
   "source": "laserfont2.shp",
-  "source_sha256": "d64160c1f0b6381b44ade416889fa6ed74fe8257c132030d28c452e03cac11c1",
-  "source_lf_canonical_sha256": "24b75ac80ba22d58c6e24ad04635e7e0e73db7b7c11c263b7e1eb7fc83231895",
+  "source_sha256": "ca7faa1ea11f4afb5660a8a1b40f52625a084ad4a4841f436a23d1d37a5bea07",
+  "source_lf_canonical_sha256": "38c4a7e192e12fa54b7be6e8bd17e07807b603e53e883a3197ab732d5c81785d",
   "key_source": "../orientation-key.json",
   "key_source_sha256": "91c0df9167bbf979076a21232935812c899aaea6de684af65af591457e32efbd",
   "output": "laserfont3.shp",
-  "output_sha256": "90f98423f25d2ca547a689de27030d080db3ce97f5f25d70e9256ae745d9afc2",
-  "output_lf_canonical_sha256": "90f98423f25d2ca547a689de27030d080db3ce97f5f25d70e9256ae745d9afc2",
+  "output_sha256": "297901e1de5b5a5865a4f92e141973de8a06aa0e20c5392c7993a3489ab12aa6",
+  "output_lf_canonical_sha256": "297901e1de5b5a5865a4f92e141973de8a06aa0e20c5392c7993a3489ab12aa6",
   "output_newlines": "LF",
   "cap_height_design_units": 20,
   "reserved_character": "~",
@@ -150,189 +150,12 @@
   "key_display_segments": 26,
   "display_only": true,
   "display_bound_from_legacy_at_height5_mm": 0.0027677669529663686,
-  "compile_status": "AUTOCAD_2023_COMPILE_SUCCESS",
+  "compile_status": "PASSED_AUTOCAD_2023",
   "limits": [
     "SHX is an editable display approximation, not a cutting path.",
     "A leading tilde displays one arrow; LASEROUT adds the arrow automatically to bare labels.",
     "Final outside-face placement and physical readability require separate checks."
   ],
-  "compiled_output": "laserfont3.shx",
-  "compiled_output_sha256": "326a2258f914457dc58e575f4378d27b14c5206dfa9ff124cf6c440aeb80079a",
-  "compiled_output_bytes": 39265,
-  "native_compiled_input_shp_raw_sha256": "90f98423f25d2ca547a689de27030d080db3ce97f5f25d70e9256ae745d9afc2",
-  "native_compiled_input_shp_lf_canonical_sha256": "90f98423f25d2ca547a689de27030d080db3ce97f5f25d70e9256ae745d9afc2",
-  "native_font_boxes_at_height5_mm": {
-    "~": [
-      3.0,
-      5.0
-    ],
-    "H3": [
-      7.0,
-      5.0
-    ],
-    "~H3": [
-      11.5,
-      5.0
-    ],
-    "I3": [
-      6.0,
-      5.0
-    ],
-    "~I3": [
-      10.5,
-      5.0
-    ]
-  },
-  "compiled_binary_legacy_records_unchanged_except_tilde": 95,
-  "compiled_key_open_paths": 2,
-  "compiled_key_one_symbol": true,
-  "compiled_key_expected_paths_design_units": [
-    [
-      [
-        6,
-        0
-      ],
-      [
-        6,
-        20
-      ]
-    ],
-    [
-      [
-        0,
-        14
-      ],
-      [
-        6,
-        20
-      ],
-      [
-        12,
-        14
-      ]
-    ]
-  ],
-  "compiled_key_decoded_vertices_design_units": [
-    [
-      [
-        6.0,
-        0.0
-      ],
-      [
-        6.0,
-        1.25
-      ],
-      [
-        6.0,
-        2.5
-      ],
-      [
-        6.0,
-        3.75
-      ],
-      [
-        6.0,
-        5.0
-      ],
-      [
-        6.0,
-        6.25
-      ],
-      [
-        6.0,
-        7.5
-      ],
-      [
-        6.0,
-        8.75
-      ],
-      [
-        6.0,
-        10.0
-      ],
-      [
-        6.0,
-        11.25
-      ],
-      [
-        6.0,
-        12.5
-      ],
-      [
-        6.0,
-        13.75
-      ],
-      [
-        6.0,
-        15.0
-      ],
-      [
-        6.0,
-        16.25
-      ],
-      [
-        6.0,
-        17.5
-      ],
-      [
-        6.0,
-        18.75
-      ],
-      [
-        6.0,
-        20.0
-      ]
-    ],
-    [
-      [
-        0.0,
-        14.0
-      ],
-      [
-        1.2,
-        15.2
-      ],
-      [
-        2.4,
-        16.4
-      ],
-      [
-        3.5999999999999996,
-        17.599999999999998
-      ],
-      [
-        4.8,
-        18.799999999999997
-      ],
-      [
-        6.0,
-        19.999999999999996
-      ],
-      [
-        7.2,
-        18.799999999999997
-      ],
-      [
-        8.4,
-        17.599999999999998
-      ],
-      [
-        9.6,
-        16.4
-      ],
-      [
-        10.799999999999999,
-        15.2
-      ],
-      [
-        11.999999999999998,
-        14.0
-      ]
-    ]
-  ],
-  "compiled_key_max_vertex_to_expected_stroke_error_at_height5_mm": 6.661338147750939e-16,
-  "compiled_key_advance_design_units": 18,
-  "native_plot_preview_verified": false,
-  "display_review": "Compiled-SHX decoding proves two open arrow strokes with pen-up between them and all 95 other records unchanged. Native TEXT bounding boxes confirm 5 mm height and unchanged key-to-glyph advance.",
-  "native_log_sha256": "be6d51aa467f12084f24498b428890092ce69828b5843b961bc808624ffe1ba6"
+  "compiled_shx_sha256": "76cce4aabda434696c709024aaccbef9214586cd15793db42e7427cda956bbfe",
+  "compiled_shx_bytes": 39224
 }

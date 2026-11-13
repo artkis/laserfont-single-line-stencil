@@ -1,7 +1,7 @@
 {
   "metadata": {
     "name": "laserfont2",
-    "source_sha256": "0e128ea1b4b53ff815e222bf6169b40fd5018b9cd769e65ff12e62f87dae2e3d",
+    "source_sha256": "a6ab21810c45218a68400d1fdcb2aee858d356a8eb0108ab349e81ecc0669f9c",
     "height_mm": 20,
     "target_validation_tolerance_mm": 0.02,
     "fit_sample_budget_mm": 0.012,
@@ -2729,18 +2729,6 @@
           [
             9.886859966642593,
             8.499999999999995,
-            0.0
-          ]
-        ],
-        [
-          [
-            2.9434299833212973,
-            5.0,
-            0.0
-          ],
-          [
-            6.943429983321297,
-            15.0,
             0.0
           ]
         ]
