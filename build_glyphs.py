@@ -125,7 +125,7 @@ def oval(width=12,height=20,cy=10):
     gaps=[bridge(top[-1]['q'],bottom[0]['p'],0),bridge(bottom[-1]['q'],top[0]['p'],0)]
     return [top,bottom],gaps
 paths,gaps=oval();add('O',paths,1,gaps)
-paths,gaps=oval(10);add('0',paths+[[line((3,5),(7,15))]],1,gaps,note='Narrow oval and isolated interior slash distinguish zero from O.')
+paths,gaps=oval(10);add('0',paths,1,gaps,note='Narrow oval with two retaining bridges; no interior slash cut.')
 paths,gaps=oval();qp=point(paths[1][-1],.55)
 add('Q',paths+[[line(qp,(14,0))]],1,gaps,note='External Q tail begins exactly on bowl, not across it; no recut intersection.')
 

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "name": "laserfont2",
-    "source_sha256": "0e128ea1b4b53ff815e222bf6169b40fd5018b9cd769e65ff12e62f87dae2e3d",
+    "source_sha256": "a6ab21810c45218a68400d1fdcb2aee858d356a8eb0108ab349e81ecc0669f9c",
     "height_mm": 20,
     "target_validation_tolerance_mm": 0.02,
     "fit_sample_budget_mm": 0.012,
@@ -192,9 +192,9 @@
       "min_segment_length_mm": 0.1940012771986215
     },
     "0": {
-      "paths": 3,
+      "paths": 2,
       "arcs": 30,
-      "lines": 1,
+      "lines": 0,
       "max_sampled_error_mm": 0.00404917936610191,
       "min_segment_length_mm": 0.9571526061551694
     },
